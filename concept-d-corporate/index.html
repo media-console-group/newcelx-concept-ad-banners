@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="ad.size" content="width=300,height=600">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" content="width=300,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>NewcelX Ltd. — Investor Relations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:wght@300;400;500&amp;family=Fira+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  NewcelX Ltd. — IR display banner, 300x600 — Concept D: Corporate site / brand-native.
+  Promotes: https://media-console-group.github.io/newcelx-ir-concept/
+  Styled from the company's own CORPORATE website (https://newcelx.com/), not the IR
+  landing page that Concepts A-C are built from: its white header + logo
+  lockup, heading/body fonts, palette, accent underline bars, button style
+  and footer strip. "Homepage in miniature": each slide is one module of the
+  corporate homepage, alternating photo and light grounds. NewcelX's build uses: 1 hero -> 2 intro paragraph + stats -> 3 Team split -> 4 photo tile band.
+  Module classes (m-hero / m-stats / m-split / m-band) and the shared parts
+  (d-stat, d-list, d-arrows) live in style.css; every colour is a :root token
+  filled from brand.json "corp". NewcelX's build: hero, intro paragraph with stats, Team split, photo tile band. Photos are the site's own photography, cropped into assets/;
+  assets/logo.svg is the site's own logo file. Every claim comes from the
+  project fact sheet (.tmp/facts.md).
+-->
+
+<div id="banner" aria-label="NewcelX Ltd. investor relations advertisement">
+
+  <div id="slides">
+
+    <!-- Slide 1 — Overview -->
+    <section class="slide m-hero" data-index="0">
+      <!-- Module: homepage hero (photo, light uppercase centred title, small spaced-caps subline), on the site's
+           Investors-tile cell render. Facts: homepage tagline; Nov 9, 2026 release (Phase 1/2a planned 2027); IR page pipeline. -->
+      <img class="d-photo" src="assets/slide-1.jpg" alt="Company image: rendered stem cells">
+      <div class="hero-panel">
+        <h2>Transforming the future of type 1 diabetes</h2>
+        <p class="hero-sub">Off-the-shelf, stem cell-derived islet therapy. NCEL-101 is preclinical.</p>
+        <div class="d-stats">
+          <div class="d-stat">
+            <p class="d-value">2027</p>
+            <p class="d-label">Planned Phase 1/2a trial of NCEL-101</p>
+          </div>
+          <div class="d-stat">
+            <p class="d-value">5</p>
+            <p class="d-label">Type 1 diabetes programs in the pipeline</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 2 — Path to clinic -->
+    <section class="slide m-stats" data-index="1">
+      <!-- Module: the homepage's big uppercase purple-light intro paragraph on the indigo page.
+           Facts: Jul 1, 2026 release (Type B pre-IND meeting; tegoprubart 100+ recipients); Nov 9, 2026 release (2027). -->
+      <div class="stats-head">
+        <h2>FDA pre-IND meeting completed for NCEL-101</h2>
+        <p>Favorable feedback on manufacturing (CMC) and the preclinical program, per the company, allowing it to proceed toward IND-enabling work.</p>
+      </div>
+      <div class="d-stats">
+        <div class="d-stat">
+          <p class="d-value">Jul 2026</p>
+          <p class="d-label">Type B pre-IND meeting with the FDA</p>
+        </div>
+        <div class="d-stat">
+          <p class="d-value">2027</p>
+          <p class="d-label">Planned Phase 1/2a trial with Eledon&rsquo;s tegoprubart</p>
+        </div>
+        <div class="d-stat">
+          <p class="d-value">100+</p>
+          <p class="d-label">Transplant recipients have received tegoprubart, an investigational drug, in studies</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 3 — Platform -->
+    <section class="slide m-split" data-index="2">
+      <!-- Module: homepage "Team" split (photo beside a light uppercase purple heading and copy), stacked.
+           Facts: Jul 1, 2026 release (preclinical profile); Apr 2026 deck via IR page (seven stages). -->
+      <figure class="split-fig">
+        <img class="split-photo" src="assets/slide-3.jpg" alt="Company image: three scientists at a laboratory display table">
+      </figure>
+      <div class="split-card">
+        <h2>The Science</h2>
+        <ul class="d-list">
+          <li>Islet cells made from a clinical-grade stem cell line in seven stages, then enriched.
+            <ul class="d-arrows">
+              <li>99.98% of cells of endocrine lineage</li>
+              <li>About 60% beta cells (insulin, NKX6.1)</li>
+              <li>Over 96% non-proliferative</li>
+            </ul>
+          </li>
+        </ul>
+        <p class="split-note">Preclinical data, as reported by the company.</p>
+      </div>
+    </section>
+
+    <!-- Slide 4 — Pipeline and partners -->
+    <section class="slide m-band" data-index="3">
+      <!-- Module: homepage photo tile with its violet label bar ("Investors"), as a full band over the Science-tile
+           cleanroom photo. Facts: IR page pipeline (Apr 2026 deck); Jul 15, 2026 release (Brazil patent); Jul 8, 2026 (SAB). -->
+      <img class="d-photo" src="assets/slide-4.jpg" alt="Company image: a scientist in a gown working at a cleanroom cabinet">
+      <div class="band-content">
+        <p class="tile-label">Pipeline</p>
+        <h2>One stem cell platform for type 1 diabetes</h2>
+        <div class="d-stats">
+          <div class="d-stat">
+            <p class="d-value">5</p>
+            <p class="d-label">Diabetes programs, incl. iTolerance and TargetGene</p>
+          </div>
+          <div class="d-stat">
+            <p class="d-value">Jul 2026</p>
+            <p class="d-label">NCEL-101 patent granted in Brazil</p>
+          </div>
+        </div>
+        <p class="band-note">Islet-transplant pioneer Camillo Ricordi joined the Scientific Advisory Board in July 2026.</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- Persistent chrome — the corporate site's header, never rotates -->
+  <header id="top-bar" class="reveal" data-delay="0">
+    <img id="logo" src="assets/logo.svg" alt="NewcelX Ltd." width="118" height="25">
+    <span id="ticker">NASDAQ:&nbsp;NCEL</span>
+  </header>
+
+  <!-- Slider controls: round navy buttons, like the homepage slider's pause control -->
+  <button type="button" class="nav-arrow" id="arrow-prev" aria-label="Previous slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 6 8l4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button type="button" class="nav-arrow" id="arrow-next" aria-label="Next slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l4 5-4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div id="bottom-fixed" class="reveal" data-delay="4">
+    <div id="dots" role="tablist" aria-label="Slide selector">
+      <button class="dot active" data-index="0" aria-label="Slide 1: Overview"></button>
+      <button class="dot" data-index="1" aria-label="Slide 2: Path to clinic"></button>
+      <button class="dot" data-index="2" aria-label="Slide 3: The science"></button>
+      <button class="dot" data-index="3" aria-label="Slide 4: Pipeline"></button>
+    </div>
+
+    <!-- The corporate site's .btn: radius/gradient border from brand.json corp, arrow after the label -->
+    <a href="#" id="cta">
+      <span>Investors</span>
+      <svg id="cta-arrow" viewBox="0 0 24 25" aria-hidden="true"><path d="M12 4.18066L10.585 5.59566L16.17 11.1807H4V13.1807H16.17L10.585 18.7657L12 20.1807L20 12.1807L12 4.18066Z"/></svg>
+    </a>
+
+    <!-- The corporate site's footer strip, carrying the required forward-looking-statements line -->
+    <p id="fls"><span>NCEL-101 is preclinical and investigational; no approved products. Lab data are company-reported. Tegoprubart is an investigational Eledon drug. Forward-looking statements, incl. IND and trial timing. See SEC filings for risk factors.</span></p>
+  </div>
+
+  <!-- Standard HTML5-ad click-tag plumbing -->
+  <div id="click-tag-wrapper"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="ad.size" content="width=300,height=600">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" content="width=300,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>NewcelX Ltd. — Investor Relations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:wght@400;500;600&amp;family=Fira+Sans:wght@400;500;600;700&amp;family=Fira+Code:wght@500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  NewcelX Ltd. — IR display banner, 300x600 — Concept A: Photo / Dark.
+  Promotes: https://media-console-group.github.io/newcelx-ir-concept/
+  Full-bleed real photography per slide (Ken Burns zoom + scrims), a
+  floating stat chip, persistent logo/ticker chrome, stat row + CTA +
+  forward-looking-statements line. Concept C is generated from this file
+  (scripts/build_concept_c.py), so re-run that after every edit here.
+  Every slide's copy and stat must come from the live IR site.
+-->
+
+<div id="banner" aria-label="NewcelX Ltd. investor relations advertisement">
+
+  <div id="slides">
+    <!-- Slide 1 -->
+    <section class="slide" data-index="0">
+      <img class="slide-bg" src="assets/slide-1.jpg" alt="Rendered stem cells, from the NewcelX website">
+      <div class="slide-scrim-top"></div>
+      <div class="slide-scrim-bottom"></div>
+      <div class="slide-copy">
+        <div class="mid-chip">
+          <span class="chip-num">2027</span>
+          <span class="chip-label">Planned Phase 1/2a trial of NCEL-101<br>with Eledon&rsquo;s tegoprubart</span>
+        </div>
+        <div class="copy-bottom">
+          <div class="kicker">Type 1 diabetes &middot; Cell therapy</div>
+          <h1>Toward a<br>cure for<br><em>type 1 diabetes.</em></h1>
+          <p>NCEL-101: enriched, off-the-shelf stem cell-derived islets. Preclinical.</p>
+        </div>
+      </div>
+    </section>
+    <!-- Slide 2 -->
+    <section class="slide" data-index="1">
+      <img class="slide-bg" src="assets/slide-2.jpg" alt="A NewcelX scientist pipetting into sample tubes, from the NewcelX website">
+      <div class="slide-scrim-top"></div>
+      <div class="slide-scrim-bottom"></div>
+      <div class="slide-copy">
+        <div class="mid-chip">
+          <span class="chip-num">Type B</span>
+          <span class="chip-label">FDA pre-IND meeting on NCEL-101,<br>announced Jul 1, 2026</span>
+        </div>
+        <div class="copy-bottom">
+          <div class="kicker">Regulatory &middot; Path to clinic</div>
+          <h1>FDA feedback<br>in hand for<br><em>NCEL-101.</em></h1>
+          <p>Favorable feedback on manufacturing and preclinical work, per the company.</p>
+        </div>
+      </div>
+    </section>
+    <!-- Slide 3 -->
+    <section class="slide" data-index="2">
+      <img class="slide-bg" src="assets/slide-3.jpg" alt="Micrograph of NCEL-101 enriched stem cell-derived islet clusters, from the company presentation">
+      <div class="slide-scrim-top"></div>
+      <div class="slide-scrim-bottom"></div>
+      <div class="slide-copy">
+        <div class="mid-chip">
+          <span class="chip-num">99.98<em>%</em></span>
+          <span class="chip-label">NCEL-101 cells of endocrine lineage<br>preclinical, as reported by the company</span>
+        </div>
+        <div class="copy-bottom">
+          <div class="kicker">Platform &middot; Enrichment</div>
+          <h1>Islets made<br>from stem cells,<br><em>then enriched.</em></h1>
+          <p>About 60% beta cells co-expressing insulin and NKX6.1; over 96% non-proliferative.</p>
+        </div>
+      </div>
+    </section>
+    <!-- Slide 4 -->
+    <section class="slide" data-index="3">
+      <img class="slide-bg" src="assets/slide-4.jpg" alt="Scientists at microscopes along a laboratory bench, from the NewcelX website">
+      <div class="slide-scrim-top"></div>
+      <div class="slide-scrim-bottom"></div>
+      <div class="slide-copy">
+        <div class="mid-chip">
+          <span class="chip-num">100<em>+</em></span>
+          <span class="chip-label">Transplant recipients have received<br>tegoprubart in studies (Eledon)</span>
+        </div>
+        <div class="copy-bottom">
+          <div class="kicker">Partners &middot; Pipeline</div>
+          <h1>Paired with<br>Eledon&rsquo;s<br><em>tegoprubart.</em></h1>
+          <p>Planned trial partner; tegoprubart is investigational. NCEL-101 patent granted in Brazil, Jul 2026.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Persistent chrome — sits above the rotating slides -->
+  <header id="top-bar" class="reveal" data-delay="0">
+    <div id="logo"><img class="lockup" src="assets/logo-white.svg" alt="NewcelX" width="110" height="23"></div>
+    <div id="eyebrow">NASDAQ:&nbsp;NCEL<br>INVESTOR&nbsp;RELATIONS</div>
+  </header>
+
+  <button type="button" class="nav-arrow" id="arrow-prev" aria-label="Previous slide">
+    <svg viewBox="0 0 16 16"><path d="M10 3 6 8l4 5" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button type="button" class="nav-arrow" id="arrow-next" aria-label="Next slide">
+    <svg viewBox="0 0 16 16"><path d="M6 3l4 5-4 5" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div id="bottom-fixed" class="reveal" data-delay="4">
+    <div id="dots" role="tablist" aria-label="Slide selector">
+      <button class="dot active" data-index="0" aria-label="Slide 1: Overview"></button>
+      <button class="dot" data-index="1" aria-label="Slide 2: Regulatory"></button>
+      <button class="dot" data-index="2" aria-label="Slide 3: Platform"></button>
+      <button class="dot" data-index="3" aria-label="Slide 4: Partners"></button>
+    </div>
+
+    <div id="stat-row">
+      <div class="stat">
+        <span class="stat-num">5 <em>programs</em></span>
+        <span class="stat-label">Type 1 diabetes pipeline</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat">
+        <span class="stat-num">Jul <em>2026</em></span>
+        <span class="stat-label">FDA pre-IND meeting held</span>
+      </div>
+    </div>
+
+    <a href="#" id="cta">
+      <span>Explore NewcelX IR</span>
+      <svg viewBox="0 0 16 16" id="cta-arrow" aria-hidden="true"><path d="M4 8h8M8 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+    <p id="disclosure">NCEL-101 is preclinical and investigational; no approved products. Lab data are preclinical, company-reported. Tegoprubart is an investigational Eledon drug. Forward-looking statements, incl. IND and trial timing. See SEC filings for risk factors.</p>
+  </div>
+
+  <!-- Standard HTML5-ad click-tag plumbing -->
+  <div id="click-tag-wrapper"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
